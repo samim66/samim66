@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White Sneakers",
+    "category": "Footwear",
+    "price": 89.99,
+    "description": "Comfortable and stylish white sneakers perfect for everyday wear. Made with premium materials for long-lasting durability.",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["7", "8", "9", "10", "11"],
+    "colors": ["White", "Black", "Gray"],
+    "trending": true,
+    "stock": 45
+  },
+  {
+    "id": 2,
+    "name": "Wireless Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 149.99,
+    "description": "Premium noise-cancelling headphones with 30-hour battery life. Crystal clear sound quality for music lovers.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1545127398-14699f92334b?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["One Size"],
+    "colors": ["Black", "Silver", "Rose Gold"],
+    "trending": true,
+    "stock": 32
+  },
+  {
+    "id": 3,
+    "name": "Leather Crossbody Bag",
+    "category": "Accessories",
+    "price": 129.99,
+    "description": "Elegant genuine leather crossbody bag with adjustable strap. Perfect for daily use with multiple compartments.",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1564422170194-896b89110ef8?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["Small", "Medium", "Large"],
+    "colors": ["Brown", "Black", "Tan"],
+    "trending": true,
+    "stock": 28
+  },
+  {
+    "id": 4,
+    "name": "Smart Fitness Watch",
+    "category": "Electronics",
+    "price": 199.99,
+    "description": "Track your fitness goals with this advanced smartwatch. Heart rate monitor, GPS, and waterproof design.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["Small", "Medium", "Large"],
+    "colors": ["Black", "Blue", "Red"],
+    "trending": true,
+    "stock": 50
+  },
+  {
+    "id": 5,
+    "name": "Cotton Graphic T-Shirt",
+    "category": "Clothing",
+    "price": 29.99,
+    "description": "Soft and breathable cotton t-shirt with modern graphic design. Perfect for casual everyday wear.",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "colors": ["White", "Black", "Navy", "Gray"],
+    "trending": true,
+    "stock": 100
+  },
+  {
+    "id": 6,
+    "name": "Stainless Steel Water Bottle",
+    "category": "Accessories",
+    "price": 34.99,
+    "description": "Insulated stainless steel water bottle keeps drinks cold for 24 hours or hot for 12 hours. BPA-free and eco-friendly.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1607013251379-e6eecfffe234?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1588595130646-c6b5a6d3e0c5?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["500ml", "750ml", "1L"],
+    "colors": ["Silver", "Black", "Blue", "Pink"],
+    "trending": true,
+    "stock": 75
+  },
+  {
+    "id": 7,
+    "name": "Denim Jacket",
+    "category": "Clothing",
+    "price": 79.99,
+    "description": "Classic denim jacket with a modern fit. Versatile piece that goes with any outfit.",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1543076659-9380cdf10613?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Light Blue", "Dark Blue", "Black"],
+    "trending": false,
+    "stock": 40
+  },
+  {
+    "id": 8,
+    "name": "Yoga Mat with Carrying Strap",
+    "category": "Sports",
+    "price": 44.99,
+    "description": "Non-slip yoga mat with extra cushioning. Includes carrying strap for easy transport.",
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["Standard"],
+    "colors": ["Purple", "Blue", "Pink", "Green"],
+    "trending": false,
+    "stock": 60
+  },
+  {
+    "id": 9,
+    "name": "Polarized Sunglasses",
+    "category": "Accessories",
+    "price": 119.99,
+    "description": "UV400 protection polarized sunglasses with stylish frame. Perfect for driving and outdoor activities.",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["One Size"],
+    "colors": ["Black", "Tortoise", "Gold"],
+    "trending": false,
+    "stock": 55
+  },
+  {
+    "id": 10,
+    "name": "Running Shorts",
+    "category": "Sports",
+    "price": 39.99,
+    "description": "Lightweight and breathable running shorts with built-in liner. Moisture-wicking fabric keeps you dry.",
+    "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1598032895397-b9c644f8d06a?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Black", "Navy", "Gray", "Red"],
+    "trending": false,
+    "stock": 80
+  },
+  {
+    "id": 11,
+    "name": "Laptop Backpack",
+    "category": "Accessories",
+    "price": 69.99,
+    "description": "Spacious laptop backpack with padded compartment for up to 15.6\" laptops. Multiple pockets for organization.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1581605405669-fcdf81165afa?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["One Size"],
+    "colors": ["Black", "Gray", "Navy"],
+    "trending": false,
+    "stock": 35
+  },
+  {
+    "id": 12,
+    "name": "Ceramic Coffee Mug Set",
+    "category": "Home",
+    "price": 24.99,
+    "description": "Set of 4 elegant ceramic coffee mugs. Microwave and dishwasher safe. Perfect for your morning coffee.",
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=500&h=500&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1517256064527-09c73fc73e38?w=500&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&h=500&fit=crop"
+    ],
+    "sizes": ["350ml"],
+    "colors": ["White", "Black", "Blue", "Gray"],
+    "trending": false,
+    "stock": 90
+  }
+]
